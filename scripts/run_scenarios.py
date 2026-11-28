@@ -95,6 +95,7 @@ def main() -> None:
     scen("England-average ambulance times", v=dict(v0, amb_mean_min=7.94, amb_p90_min=14.182))
     scen("AED used in 20% of deliveries", v=dict(v0, p_aed_used=0.20))
     scen("AED used in 50% (dispatcher referral)", v=dict(v0, p_aed_used=0.50))
+    scen("Lower utility (blended 0.55, as Achana 2020)", v=dict(v0, utility_favourable=0.65, utility_unfavourable=0.15))
     scen("No downstream NHS costs for survivors", v=dict(v0, survivor_cost_gbp=0.0))
     scen("Shared with medical logistics (50% of fixed costs)", v=dict(v0, joint_use_share=0.5))
     scen("Combined: 50% use, 2-min arrival-to-shock, 1:10 pilots",
@@ -102,6 +103,9 @@ def main() -> None:
     scen("Combined + shared with logistics",
          v=dict(v0, p_aed_used=0.50, bystander_retrieve_apply_min=2.0 - v0["winch_min"], hubs_per_seat=10.0,
                 joint_use_share=0.5))
+    scen("Combined + shared, lower utility (0.55)",
+         v=dict(v0, p_aed_used=0.50, bystander_retrieve_apply_min=2.0 - v0["winch_min"], hubs_per_seat=10.0,
+                joint_use_share=0.5, utility_favourable=0.65, utility_unfavourable=0.15))
     (RES / "scenarios.json").write_text(json.dumps(rows, indent=1, default=float), encoding="utf-8")
 
     # --- Reconciliation with Basu et al. 2026: start from their assumptions, add ours one at a time

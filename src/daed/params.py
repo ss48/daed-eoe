@@ -106,7 +106,8 @@ PARAMS: list[Param] = [
           group="Epidemiology"),
     Param("sorties_per_ohca_call", 1.5, "uniform", 1.0, 2.0, unit="", flag="ASSUMED",
           source="Drone sorties per attended OHCA call, allowing for suspected arrests that are not confirmed "
-                 "(in Sweden 211 alerts led to 72 deployments, Schierbeck 2023)", group="Epidemiology"),
+                 "(in Sweden 211 suspected-arrest alerts covered 133 attended arrests, 68 treated and 65 not, i.e. about 1.6 "
+                 "alerts per attended arrest; Schierbeck et al. 2023 Lancet Digit Health 5:e862)", group="Epidemiology"),
     # --- Ambulance ----------------------------------------------------------
     Param("amb_mean_min", float(_AMB.get("EEAST", {}).get("c1_mean_min", 8.646)), "fixed", unit="min",
           source=AMB_SRC + " (Category 1 mean)", group="Ambulance"),
@@ -131,7 +132,8 @@ PARAMS: list[Param] = [
     # --- Drone --------------------------------------------------------------
     Param("drone_dispatch_min", 2.3, "gamma", 2.3, 0.45, unit="min", flag="sourced",
           source="Call to take-off 2:18 (IQR 2:13-2:38), UK BVLOS simulation, Smith et al. 2025 Resusc Plus "
-                 "25:101045; live Swedish service ~3.3 min (Schierbeck et al. 2023)",
+                 "25:101045; live Swedish service ~3.3 min (call to dispatch 1:59 plus dispatch to take-off 1:20, medians; "
+                 "Schierbeck et al. 2023)",
           group="Drone"),
     Param("drone_cruise_kmh", 60.0, "fixed", unit="km/h", flag="sourced",
           source=AIR8 + "; cruise at which the energy model is calibrated (max 90). 80 km/h is a scenario",
@@ -173,11 +175,12 @@ PARAMS: list[Param] = [
           group="Outcomes"),
     Param("utility_favourable", 0.85, "beta", *_beta_from_mean(0.85, 100), flag="ASSUMED",
           source="Utility, good neurological outcome (CPC 1-2). Blended utility 0.72 is close to the 0.7 used by "
-                 "Petrie et al. 2015; Achana et al. 2020 report 0.48-0.60 at discharge", group="Outcomes"),
+                 "Petrie et al. 2015; Achana et al. 2020 report 0.48-0.60 at discharge (lower-utility scenario)", group="Outcomes"),
     Param("utility_unfavourable", 0.20, "beta", *_beta_from_mean(0.20, 100), flag="ASSUMED",
           source="Utility, poor neurological outcome (CPC 3-4)", group="Outcomes"),
-    Param("favourable_fraction", 0.80, "beta", *_beta_from_mean(0.80, 50), flag="ASSUMED",
-          source="Share of survivors with good neurological outcome (CPC 1-2)", group="Outcomes"),
+    Param("favourable_fraction", 0.80, "beta", *_beta_from_mean(0.80, 50), flag="sourced",
+          source="Share of survivors with good neurological outcome (CPC 1-2): 26/33 (79%) in the "
+                 "Petrie et al. 2015 BMJ Open 5:e005797 model", group="Outcomes"),
     Param("life_years", 11.9, "gamma", 11.9, 2.0, unit="years", flag="sourced",
           source="Mean survival 11.9 y (15-y restricted) after OHCA discharge, Andrew et al. 2017 Heart 103:1104 "
                  "(as used by Bauer 2021 and Basu 2027); Petrie et al. 2015 assume 6 y", group="Outcomes"),
@@ -214,7 +217,8 @@ PARAMS: list[Param] = [
                  "scenario", group="Costs"),
     Param("survivor_cost_gbp", 66_000.0, "gamma", 66_000.0, 20_000.0, unit="GBP/additional survivor",
           flag="derived", source="Hospital cost per survivor to discharge GBP 50,000 at 2011/12 tariffs (Petrie et al. "
-          "2015 BMJ Open 5:e005797) inflated to 2025/26 with an approximate NHS cost index (x1.32). In-hospital only", group="Costs"),
+          "2015 BMJ Open 5:e005797) inflated with the NHS Cost Inflation Index (x1.32; PSSRU Unit Costs of Health and Social Care 2025, "
+          "Table 12.1.1, gives x1.30 for 2014/15-2024/25 alone). In-hospital only", group="Costs"),
 ]
 
 

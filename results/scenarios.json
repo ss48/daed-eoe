@@ -117,10 +117,19 @@
   "nmb_opt_nmb30k": 0.0
  },
  {
-  "scenario": "AED used in 50% (dispatcher referral)",
+  "scenario": "AED used in 50% (after dispatcher training)",
   "icer_15": 82079.66668919876,
   "survivors_15": 2.9976811091105975,
   "min_icer": 76128.54501193286,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Lower utility (blended 0.55, as Achana 2020)",
+  "icer_15": 152976.6577434413,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 141244.17673398225,
   "min_icer_p": 5,
   "nmb_opt_p_30k": 0,
   "nmb_opt_nmb30k": 0.0
@@ -160,5 +169,14 @@
   "min_icer_p": 20,
   "nmb_opt_p_30k": 30,
   "nmb_opt_nmb30k": 171083.3211450749
+ },
+ {
+  "scenario": "Combined + shared, lower utility (0.55)",
+  "icer_15": 37630.53484479333,
+  "survivors_15": 6.1494853353431855,
+  "min_icer": 35211.870816587034,
+  "min_icer_p": 20,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
  }
 ]
