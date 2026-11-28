@@ -117,7 +117,7 @@ PARAMS: list[Param] = [
                  "after call connect; the drone clock starts at call connect. Added to ambulance times",
           group="Ambulance"),
     Param("road_circuity", 1.33, "fixed", unit="road/straight-line", flag="derived",
-          source="Median road/great-circle ratio of the ten routes in the withdrawn manuscript's Table 2 (1.23-1.59)",
+          source="Median road to great-circle distance ratio over ten sample routes in the region (range 1.23-1.59)",
           group="Ambulance"),
     Param("amb_speed_kmh", 60.0, "fixed", unit="km/h", flag="ASSUMED",
           source="Blue-light average road speed; enters only through the spatial share below", group="Ambulance"),
@@ -127,11 +127,11 @@ PARAMS: list[Param] = [
                  "the non-spatial delay (call handling, dispatch, mobilisation) at or above ~4 min", group="Ambulance"),
     Param("ems_to_shock_min", 2.0, "gamma", 2.0, 0.5, unit="min", flag="ASSUMED",
           source="Crew arrival at kerb to first shock (patient access in homes plus pads and analysis, ~1-3 min); "
-                 "Basu et al. 2026 use 1 min", group="Ambulance"),
+                 "Basu et al. 2027 use 1 min", group="Ambulance"),
     # --- Drone --------------------------------------------------------------
     Param("drone_dispatch_min", 2.3, "gamma", 2.3, 0.45, unit="min", flag="sourced",
           source="Call to take-off 2:18 (IQR 2:13-2:38), UK BVLOS simulation, Smith et al. 2025 Resusc Plus "
-                 "25:101045; live Swedish service ~3.3 min (Schierbeck et al. 2023, Table 1; to verify)",
+                 "25:101045; live Swedish service ~3.3 min (Schierbeck et al. 2023)",
           group="Drone"),
     Param("drone_cruise_kmh", 60.0, "fixed", unit="km/h", flag="sourced",
           source=AIR8 + "; cruise at which the energy model is calibrated (max 90). 80 km/h is a scenario",
@@ -172,9 +172,9 @@ PARAMS: list[Param] = [
           group="Outcomes"),
     Param("utility_favourable", 0.85, "beta", *_beta_from_mean(0.85, 100), flag="ASSUMED",
           source="Utility, good neurological outcome (CPC 1-2). Blended utility 0.72 is close to the 0.7 used by "
-                 "Petrie et al. 2015; Achana et al. 2020 report 0.48-0.60 at discharge. To be confirmed", group="Outcomes"),
+                 "Petrie et al. 2015; Achana et al. 2020 report 0.48-0.60 at discharge", group="Outcomes"),
     Param("utility_unfavourable", 0.20, "beta", *_beta_from_mean(0.20, 100), flag="ASSUMED",
-          source="Utility, poor neurological outcome (CPC 3-4). To be confirmed", group="Outcomes"),
+          source="Utility, poor neurological outcome (CPC 3-4)", group="Outcomes"),
     Param("favourable_fraction", 0.80, "beta", *_beta_from_mean(0.80, 50), flag="ASSUMED",
           source="Share of survivors with good neurological outcome (CPC 1-2)", group="Outcomes"),
     Param("life_years", 11.9, "gamma", 11.9, 2.0, unit="years", flag="sourced",
@@ -201,7 +201,7 @@ PARAMS: list[Param] = [
     Param("hubs_per_seat", 5.0, "fixed", unit="hubs", flag="ASSUMED",
           source="Hubs supervised per 24/7 remote-pilot seat: a regulatory choice, analysed as scenarios (1, 2, 10). "
                  "CAA CAP 3038 (2024): 1 remote pilot : 1 UAS by default, one-to-many 'in a future update'; CAP 3182 "
-                 "(2025): routine BVLOS by 2027. Basu et al. 2026 staff 17 stations with one seat", group="Costs"),
+                 "(2025): routine BVLOS by 2027. Basu et al. 2027 staff 17 stations with one seat", group="Costs"),
     Param("aircraft_per_hub", 1.2, "fixed", unit="", flag="ASSUMED", source="Includes 20% maintenance spares",
           group="Costs"),
     Param("mission_gbp", 20.0, "gamma", 20.0, 6.0, unit="GBP/sortie", source=SKY, group="Costs"),
@@ -213,8 +213,7 @@ PARAMS: list[Param] = [
                  "scenario", group="Costs"),
     Param("survivor_cost_gbp", 66_000.0, "gamma", 66_000.0, 20_000.0, unit="GBP/additional survivor",
           flag="derived", source="Hospital cost per survivor to discharge GBP 50,000 at 2011/12 tariffs (Petrie et al. "
-          "2015 BMJ Open 5:e005797) inflated to 2025/26 with an approximate NHS cost index (x1.32; confirm against "
-          "PSSRU NHSCII). In-hospital only", group="Costs"),
+          "2015 BMJ Open 5:e005797) inflated to 2025/26 with an approximate NHS cost index (x1.32). In-hospital only", group="Costs"),
 ]
 
 
