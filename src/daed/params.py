@@ -145,8 +145,9 @@ PARAMS: list[Param] = [
           source="Hover and winch release of AED", group="Drone"),
     Param("bystander_retrieve_apply_min", 4.08, "gamma", 4.08, 0.6, unit="min", flag="sourced",
           source="Drone arrival to first shock 4:35 (IQR 3:39-4:46; lone bystander, UK BVLOS simulation; Smith et al. "
-                 "2025 Resusc Plus 25:101045) less 0.5 min winch. Faster retrieval is examined in the "
-                 "threshold analysis", group="Drone"),
+                 "2025 Resusc Plus 25:101045) less 0.5 min winch. Faster retrieval (first shock a mean 112 s after "
+                 "notification of delivery, AED 11 m away; Finney et al. 2025 Br Paramed J 10:56) is examined "
+                 "in the threshold analysis", group="Drone"),
     Param("p_aed_used", 1 / 3, "beta", 6.0, 12.0, unit="", flag="sourced",
           source="Drone AED attached in 6/18 true OHCAs where the drone arrived first (Schierbeck et al. 2023 Lancet "
                  "Digit Health 5:e862): Beta(6,12). With dispatcher referral 26/62 (42%), rising to 50% after "
