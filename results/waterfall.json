@@ -1,0 +1,44 @@
+[
+ {
+  "step": "Basu et al. assumptions",
+  "icer_15": 5378.624825838618,
+  "min_icer": 5264.370025172171,
+  "min_icer_p": 17
+ },
+ {
+  "step": "+ full operating costs (pilots 1:5, insurance, programme, AEDs)",
+  "icer_15": 11629.578990988024,
+  "min_icer": 10736.878171568365,
+  "min_icer_p": 5
+ },
+ {
+  "step": "+ UK timings (lone-bystander 4.6 min, crew 2 min, ARP clock)",
+  "icer_15": 14565.915704131492,
+  "min_icer": 13431.589289917054,
+  "min_icer_p": 5
+ },
+ {
+  "step": "+ eligible group and anchor (13.1%, 29.0%)",
+  "icer_15": 21923.56401543811,
+  "min_icer": 20216.257845227407,
+  "min_icer_p": 5
+ },
+ {
+  "step": "+ observed AED use (0.33)",
+  "icer_15": 62316.236447525465,
+  "min_icer": 57111.5537805945,
+  "min_icer_p": 5
+ },
+ {
+  "step": "+ utility weights and 3.5% discounting",
+  "icer_15": 107306.7431983455,
+  "min_icer": 98344.43131611985,
+  "min_icer_p": 5
+ },
+ {
+  "step": "+ survivors' in-hospital NHS costs (= base case)",
+  "icer_15": 116857.16910957321,
+  "min_icer": 107894.85722734756,
+  "min_icer_p": 5
+ }
+]

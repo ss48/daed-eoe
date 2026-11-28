@@ -1,0 +1,164 @@
+[
+ {
+  "scenario": "Base case",
+  "icer_15": 116857.16910957321,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 107894.85722734756,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "All rhythms benefit (anchor 9.5%, non-EMS-witnessed)",
+  "icer_15": 57782.51425623841,
+  "survivors_15": 4.446160332997997,
+  "min_icer": 53754.14655449912,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Crude (not age-specific) incidence",
+  "icer_15": 104888.08481160107,
+  "survivors_15": 2.24899198833247,
+  "min_icer": 96827.63044938633,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Airspace: also exclude aerodrome restriction zones",
+  "icer_15": 132160.46471566163,
+  "survivors_15": 1.6877254539406779,
+  "min_icer": 130743.8560105705,
+  "min_icer_p": 10,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Airspace: ignored",
+  "icer_15": 116780.19252977618,
+  "survivors_15": 2.0019639746508,
+  "min_icer": 107740.43236155713,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Still air, always flyable",
+  "icer_15": 105457.31494667334,
+  "survivors_15": 2.3194987016698416,
+  "min_icer": 98468.48568109801,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Cruise 80 km/h",
+  "icer_15": 88095.51624617667,
+  "survivors_15": 2.7754291280211065,
+  "min_icer": 81136.22349344971,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Remote pilots 1:1 (CAA default)",
+  "icer_15": 339293.5619215512,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 271521.53596664406,
+  "min_icer_p": 2,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Remote pilots 1:2",
+  "icer_15": 209538.99944789734,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 170542.53675478252,
+  "min_icer_p": 4,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Remote pilots 1:10",
+  "icer_15": 98320.80304190838,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 88260.09889197323,
+  "min_icer_p": 10,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Hubs on ambulance estate only",
+  "icer_15": 135463.65430415104,
+  "survivors_15": 1.7002452808383157,
+  "min_icer": 126864.16675215642,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "England-average ambulance times",
+  "icer_15": 144893.30433284712,
+  "survivors_15": 1.5436015542317487,
+  "min_icer": 133184.17664273773,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "AED used in 20% of deliveries",
+  "icer_15": 186412.17395032212,
+  "survivors_15": 1.199072443644239,
+  "min_icer": 171427.48165817696,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "AED used in 50% (dispatcher referral)",
+  "icer_15": 82079.66668919876,
+  "survivors_15": 2.9976811091105975,
+  "min_icer": 76128.54501193286,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "No downstream NHS costs for survivors",
+  "icer_15": 107306.7431983455,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 98344.43131611985,
+  "min_icer_p": 5,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Shared with medical logistics (50% of fixed costs)",
+  "icer_15": 75802.01457689368,
+  "survivors_15": 1.9984540727403983,
+  "min_icer": 75802.01457689368,
+  "min_icer_p": 15,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Combined: 50% use, 2-min arrival-to-shock, 1:10 pilots",
+  "icer_15": 39075.648132131915,
+  "survivors_15": 6.1494853353431855,
+  "min_icer": 35490.43688338877,
+  "min_icer_p": 10,
+  "nmb_opt_p_30k": 0,
+  "nmb_opt_nmb30k": 0.0
+ },
+ {
+  "scenario": "Combined + shared with logistics",
+  "icer_15": 28745.547450883794,
+  "survivors_15": 6.1494853353431855,
+  "min_icer": 26897.95687378176,
+  "min_icer_p": 20,
+  "nmb_opt_p_30k": 30,
+  "nmb_opt_nmb30k": 171083.3211450749
+ }
+]

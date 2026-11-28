@@ -1,0 +1,216 @@
+{
+ "shapley": {
+  "start_icer": 5251.222079940483,
+  "end_icer": 107293.7199662729,
+  "k_hours": 96,
+  "log_contribution": {
+   "Full operating costs": 0.6059325542776584,
+   "UK timings (crew 2 min, ARP clock offset, lone-bystander drop-to-shock)": 0.2019574141005211,
+   "Eligible group and anchor": 0.36627695217415507,
+   "Observed AED use": 0.9530115202354493,
+   "QALY weighting and discounting": 0.5434694830343116,
+   "Survivors' NHS costs": 0.34646136964774255
+  },
+  "share_of_log_change": {
+   "Full operating costs": 0.20083215267976032,
+   "UK timings (crew 2 min, ARP clock offset, lone-bystander drop-to-shock)": 0.06693738756419366,
+   "Eligible group and anchor": 0.12139996153500851,
+   "Observed AED use": 0.31586907451384855,
+   "QALY weighting and discounting": 0.1801291998969293,
+   "Survivors' NHS costs": 0.11483222381025955
+  },
+  "multiplicative_factor": {
+   "Full operating costs": 1.8329607474953151,
+   "UK timings (crew 2 min, ARP clock offset, lone-bystander drop-to-shock)": 1.2237958905528517,
+   "Eligible group and anchor": 1.4423546505999,
+   "Observed AED use": 2.5935083132859957,
+   "QALY weighting and discounting": 1.7219708588901241,
+   "Survivors' NHS costs": 1.4140548673376123
+  }
+ },
+ "external_comparison_flyable": {
+  "0-5 km": {
+   "drone_first_share": 0.4890205908974318,
+   "median_time_saved_when_first_min": 3.8860556884992015,
+   "iqr_time_saved_min": [
+    1.4659757639473143,
+    8.305850618981218
+   ],
+   "eligible_ohca_per_year": 52.218397717451516
+  },
+  "5-10 km": {
+   "drone_first_share": 0.20563086261310326,
+   "median_time_saved_when_first_min": 4.7129024941804065,
+   "iqr_time_saved_min": [
+    1.7763245153116136,
+    10.740507998560664
+   ],
+   "eligible_ohca_per_year": 44.046887729886116
+  },
+  "10-17 km": {
+   "drone_first_share": 0.09538358994025975,
+   "median_time_saved_when_first_min": 5.8836519358433925,
+   "iqr_time_saved_min": [
+    2.4279398401675274,
+    10.84996219054695
+   ],
+   "eligible_ohca_per_year": 48.90218478974043
+  },
+  "all": {
+   "drone_first_share": 0.27043067640345647,
+   "median_time_saved_when_first_min": 4.194777652643026,
+   "iqr_time_saved_min": [
+    1.5844508788876448,
+    9.194809099498231
+   ],
+   "eligible_ohca_per_year": 145.16747023707805
+  },
+  "schierbeck2023": {
+   "drone_first_share": 0.6727272727272727,
+   "median_time_saved_min": 3.2333333333333334,
+   "iqr_time_saved_min": [
+    1.7,
+    5.7
+   ],
+   "note": "conditional on deployment and delivery"
+  }
+ },
+ "s0_base": 0.8473537365198605,
+ "psa_combined": {
+  "Combined (50% use, 2-min drop-to-shock, 1:10 pilots)": {
+   "networks": [
+    "10 hubs",
+    "20 hubs",
+    "30 hubs"
+   ],
+   "deterministic_icer_vs_none": [
+    35489.033143980036,
+    36575.72991996716,
+    38715.31003371242
+   ],
+   "icer_of_means": [
+    34478.88471216275,
+    35582.27212807404,
+    37706.24820112709
+   ],
+   "deterministic_frontier": [
+    {
+     "p": 10,
+     "incremental_icer": 35489.033143980036
+    },
+    {
+     "p": 20,
+     "incremental_icer": 38209.727749528225
+    },
+    {
+     "p": 30,
+     "incremental_icer": 46205.26564576667
+    }
+   ],
+   "p_optimal_20000": {
+    "none": 0.9845,
+    "10 hubs": 0.011,
+    "20 hubs": 0.0035,
+    "30 hubs": 0.001
+   },
+   "p_optimal_25000": {
+    "none": 0.883,
+    "10 hubs": 0.058,
+    "20 hubs": 0.049,
+    "30 hubs": 0.01
+   },
+   "p_optimal_30000": {
+    "none": 0.7205,
+    "10 hubs": 0.084,
+    "20 hubs": 0.1395,
+    "30 hubs": 0.056
+   },
+   "p_optimal_35000": {
+    "none": 0.5305,
+    "10 hubs": 0.1105,
+    "20 hubs": 0.1875,
+    "30 hubs": 0.1715
+   }
+  },
+  "Combined + shared with logistics": {
+   "networks": [
+    "10 hubs",
+    "20 hubs",
+    "30 hubs"
+   ],
+   "deterministic_icer_vs_none": [
+    27431.24648393398,
+    26897.02075008703,
+    27423.005171574467
+   ],
+   "icer_of_means": [
+    26695.72875667178,
+    26219.909522580198,
+    26763.201152564063
+   ],
+   "deterministic_frontier": [
+    {
+     "p": 20,
+     "incremental_icer": 26897.02075008703
+    },
+    {
+     "p": 30,
+     "incremental_icer": 29264.30101474662
+    }
+   ],
+   "p_optimal_20000": {
+    "none": 0.856,
+    "10 hubs": 0.007,
+    "20 hubs": 0.065,
+    "30 hubs": 0.072
+   },
+   "p_optimal_25000": {
+    "none": 0.609,
+    "10 hubs": 0.0115,
+    "20 hubs": 0.11,
+    "30 hubs": 0.2695
+   },
+   "p_optimal_30000": {
+    "none": 0.3665,
+    "10 hubs": 0.0105,
+    "20 hubs": 0.1245,
+    "30 hubs": 0.4985
+   },
+   "p_optimal_35000": {
+    "none": 0.199,
+    "10 hubs": 0.006,
+    "20 hubs": 0.088,
+    "30 hubs": 0.707
+   }
+  }
+ },
+ "evppi_per_year": {
+  "bystander_retrieve_apply_min": {
+   "30000": 0.0,
+   "50000": 0.0,
+   "100000": 25076.280310620798
+  },
+  "ems_to_shock_min": {
+   "30000": 0.0,
+   "50000": 0.0,
+   "100000": 29571.602802886096
+  },
+  "p_aed_used": {
+   "30000": 0.0,
+   "50000": 0.0,
+   "100000": 95290.477259
+  }
+ },
+ "scenarios_extra": {
+  "Survival anchor 26% (public-AED cases removed)": {
+   "min_icer": 119381.58967133106,
+   "min_icer_p": 5,
+   "survivors": 0.7737812088012803
+  },
+  "Continuous remote-pilot seats (no rota rounding)": {
+   "min_icer": 107894.85722734756,
+   "min_icer_p": 5,
+   "survivors": 0.8641596633485643
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "ambulance_mean_target": 8.646,
+ "ambulance_mean_model": 8.646,
+ "ambulance_p90_target": 16.262,
+ "ambulance_p90_model": 16.261999999999993,
+ "survival_target": 0.29036827195467424,
+ "survival_model": 0.2903652277594954,
+ "drone_first_share_model": 0.23983646285964022,
+ "drone_first_share_schierbeck2023": 0.6727272727272727,
+ "median_time_saved_min_model": 3.9093595442099462,
+ "median_time_saved_min_schierbeck2023": 3.2333333333333334,
+ "missions_per_year": 4480.960253301016,
+ "missions_per_hub_per_day": 2.4553206867402824,
+ "p_hub_busy_on_request": 0.06592949122558966,
+ "k_hours": 384,
+ "survivors_K": 0.8641596633485643,
+ "survivors_K_quarter_independent": 0.8383912373897339
+}

@@ -1,0 +1,90 @@
+{
+  "_source": "OHCAO Epidemiological Report 2024, England overview v1.0 (09.09.2025); raw/ohcao_ohcao_epidemiological_report_2024_england_overview_v1.0_09.09.2025.pdf. England-wide; NWAS did not submit 2024 data. EEAST-specific values should replace these if obtained.",
+  "incidence_resus_attempted_per_100k": {
+    "value": 53.6,
+    "page": 1,
+    "note": "age/gender adjusted; = 29,241 resuscitation-attempted / population"
+  },
+  "calls_attended": {
+    "value": 96057,
+    "page": 1
+  },
+  "resuscitation_attempted": {
+    "value": 29241,
+    "page": 1
+  },
+  "location_residence": {
+    "value": 0.776,
+    "page": 2
+  },
+  "location_public": {
+    "value": 0.084,
+    "page": 2
+  },
+  "ems_response_median_min": {
+    "value": 7.2,
+    "page": 2
+  },
+  "ems_response_p90_min": {
+    "value": 16.7,
+    "page": 2
+  },
+  "ems_reached_within_7min": {
+    "value": 0.487,
+    "page": 2
+  },
+  "witnessed_bystander": {
+    "value": 0.505,
+    "page": 4
+  },
+  "witnessed_ems": {
+    "value": 0.11,
+    "page": 4
+  },
+  "unwitnessed": {
+    "value": 0.385,
+    "page": 4
+  },
+  "bystander_cpr_non_ems_witnessed": {
+    "value": 0.726,
+    "page": 4
+  },
+  "pad_use_all": {
+    "value": 0.09,
+    "page": 4
+  },
+  "pad_use_bystander_witnessed": {
+    "value": 0.119,
+    "page": 4
+  },
+  "initial_rhythm_vf_vt": {
+    "value": 0.217,
+    "page": 3
+  },
+  "survival_30d_all": {
+    "value": 0.095,
+    "page": 5
+  },
+  "survival_30d_utstein": {
+    "value": 0.29,
+    "page": 5,
+    "note": "bystander-witnessed, shockable"
+  },
+  "utstein_n": {
+    "value": 4344,
+    "page": 6
+  },
+  "utstein_survived_30d": {
+    "value": 1230,
+    "page": 6
+  },
+  "age_specific_rate_per_100k": {
+    "value": {
+      "u15": 5.05,
+      "a15_64": 32.51,
+      "a65p": 163.06
+    },
+    "page": 1,
+    "note": "OHCAO case-age shares / England Census 2021 band populations"
+  }
+}

@@ -1,0 +1,143 @@
+{
+ "voi_combined": {
+  "Combined (50% use, 2-min drop-to-shock, 1:10 pilots)": {
+   "20000": {
+    "p_network": 0.0155,
+    "evpi_per_year": 2278.9461501891133,
+    "evpi_population_10y": 19616.454031419922,
+    "evppi_population_10y": {
+     "p_aed_used": 0.0,
+     "drop_to_shock": 0.0,
+     "life_years": 0.0
+    }
+   },
+   "25000": {
+    "p_network": 0.117,
+    "evpi_per_year": 22449.18445810613,
+    "evpi_population_10y": 193235.5421951335,
+    "evppi_population_10y": {
+     "p_aed_used": 0.0,
+     "drop_to_shock": 0.0,
+     "life_years": 0.0
+    }
+   },
+   "30000": {
+    "p_network": 0.2795,
+    "evpi_per_year": 92748.83578000306,
+    "evpi_population_10y": 798352.9024567633,
+    "evppi_population_10y": {
+     "p_aed_used": 55049.606682195685,
+     "drop_to_shock": 13512.39661466787,
+     "life_years": 127027.92181862818
+    }
+   },
+   "35000": {
+    "p_network": 0.4695,
+    "evpi_per_year": 210136.9507050705,
+    "evpi_population_10y": 1808792.9955987346,
+    "evppi_population_10y": {
+     "p_aed_used": 552422.5812781911,
+     "drop_to_shock": 372608.4810557775,
+     "life_years": 699254.3293926169
+    }
+   }
+  },
+  "Combined + shared with logistics": {
+   "20000": {
+    "p_network": 0.144,
+    "evpi_per_year": 31662.167789280848,
+    "evpi_population_10y": 272538.0145213136,
+    "evppi_population_10y": {
+     "p_aed_used": 0.0,
+     "drop_to_shock": 0.0,
+     "life_years": 0.0
+    }
+   },
+   "25000": {
+    "p_network": 0.391,
+    "evpi_per_year": 145019.0290299111,
+    "evpi_population_10y": 1248278.3397099294,
+    "evppi_population_10y": {
+     "p_aed_used": 265783.04362601857,
+     "drop_to_shock": 162735.56477500658,
+     "life_years": 463531.6315572036
+    }
+   },
+   "30000": {
+    "p_network": 0.6335,
+    "evpi_per_year": 128783.27196795054,
+    "evpi_population_10y": 1108526.0326864303,
+    "evppi_population_10y": {
+     "p_aed_used": 190084.49832095075,
+     "drop_to_shock": 117756.09540034445,
+     "life_years": 386558.9229026838
+    }
+   },
+   "35000": {
+    "p_network": 0.801,
+    "evpi_per_year": 57270.76067062549,
+    "evpi_population_10y": 492968.7539771617,
+    "evppi_population_10y": {
+     "p_aed_used": 29967.722947420698,
+     "drop_to_shock": 2096.7184933744725,
+     "life_years": 82499.53143290916
+    }
+   }
+  }
+ },
+ "population_multiplier_10y": 8.607686508868186,
+ "rural_weighted": {
+  "base": {
+   "weight_1": {
+    "min_icer": 107894.85722734756,
+    "hubs": 5,
+    "survivors": 0.8641596633485643,
+    "slow_coverage": 0.2521331422592346,
+    "slow_survivors": 0.3600644487514574,
+    "all_coverage": 0.34194127551818526
+   },
+   "weight_2": {
+    "min_icer": 118367.27234340894,
+    "hubs": 10,
+    "survivors": 1.3238277884609044,
+    "slow_coverage": 0.461160408911173,
+    "slow_survivors": 0.9280320075353174,
+    "all_coverage": 0.44407652610298814
+   },
+   "weight_4": {
+    "min_icer": 123295.24566329614,
+    "hubs": 5,
+    "survivors": 0.684523041483915,
+    "slow_coverage": 0.2424510569524469,
+    "slow_survivors": 0.625249239754585,
+    "all_coverage": 0.17777454005427906
+   }
+  },
+  "combined_shared": {
+   "weight_1": {
+    "min_icer": 26897.95687378176,
+    "hubs": 20,
+    "survivors": 7.4749438037770055,
+    "slow_coverage": 0.7488190777957484,
+    "slow_survivors": 3.1425082198457157,
+    "all_coverage": 0.8191654955350723
+   },
+   "weight_2": {
+    "min_icer": 27866.753930628933,
+    "hubs": 30,
+    "survivors": 9.31347205580119,
+    "slow_coverage": 0.873960404500559,
+    "slow_survivors": 5.367980500124682,
+    "all_coverage": 0.8796651829088399
+   },
+   "weight_4": {
+    "min_icer": 29447.10473412083,
+    "hubs": 10,
+    "survivors": 3.4429534655446146,
+    "slow_coverage": 0.43106033129224297,
+    "slow_survivors": 3.04377175038754,
+    "all_coverage": 0.3480141643913591
+   }
+  }
+ }
+}

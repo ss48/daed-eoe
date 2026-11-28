@@ -1,0 +1,130 @@
+{
+ "network_hubs": 5,
+ "imd_deciles": "national (England) IMD 2025 deciles",
+ "by_decile": [
+  {
+   "imd_decile": 1,
+   "population": 252294.0,
+   "eligible_ohca_per_year": 14.507662638350261,
+   "covered_pop_share": 0.3890223310899189,
+   "survivors_per_year": 0.07260460764304588,
+   "survivors_per_million_pop": 0.28777778164778345,
+   "survivors_per_million_covered": 0.7397461756026192
+  },
+  {
+   "imd_decile": 2,
+   "population": 418265.0,
+   "eligible_ohca_per_year": 25.00026515038473,
+   "covered_pop_share": 0.42310736016640166,
+   "survivors_per_year": 0.10678817002543362,
+   "survivors_per_million_pop": 0.2553122303454356,
+   "survivors_per_million_covered": 0.6034218602224862
+  },
+  {
+   "imd_decile": 3,
+   "population": 508838.0,
+   "eligible_ohca_per_year": 32.74048605757669,
+   "covered_pop_share": 0.3641866370043118,
+   "survivors_per_year": 0.07116056190048867,
+   "survivors_per_million_pop": 0.13984915022165928,
+   "survivors_per_million_covered": 0.38400406827668293
+  },
+  {
+   "imd_decile": 4,
+   "population": 697620.0,
+   "eligible_ohca_per_year": 48.80652454974864,
+   "covered_pop_share": 0.29490123562971243,
+   "survivors_per_year": 0.08861716089734484,
+   "survivors_per_million_pop": 0.12702783879095328,
+   "survivors_per_million_covered": 0.43074705509356886
+  },
+  {
+   "imd_decile": 5,
+   "population": 764215.0,
+   "eligible_ohca_per_year": 54.27109449126911,
+   "covered_pop_share": 0.30924150926113725,
+   "survivors_per_year": 0.10080062003270499,
+   "survivors_per_million_pop": 0.1319008656369019,
+   "survivors_per_million_covered": 0.42653027386927855
+  },
+  {
+   "imd_decile": 6,
+   "population": 797779.0,
+   "eligible_ohca_per_year": 57.94043492414076,
+   "covered_pop_share": 0.30516095309603286,
+   "survivors_per_year": 0.07483108673900102,
+   "survivors_per_million_pop": 0.0937992686433223,
+   "survivors_per_million_covered": 0.3073763785689976
+  },
+  {
+   "imd_decile": 7,
+   "population": 758363.0,
+   "eligible_ohca_per_year": 54.30437729196675,
+   "covered_pop_share": 0.2828315727428685,
+   "survivors_per_year": 0.07394704322040271,
+   "survivors_per_million_pop": 0.09750876983766707,
+   "survivors_per_million_covered": 0.34475914019088494
+  },
+  {
+   "imd_decile": 8,
+   "population": 732446.0,
+   "eligible_ohca_per_year": 52.029367638617,
+   "covered_pop_share": 0.32777569950549257,
+   "survivors_per_year": 0.0853012977791606,
+   "survivors_per_million_pop": 0.11646086916873134,
+   "survivors_per_million_covered": 0.3553065994350194
+  },
+  {
+   "imd_decile": 9,
+   "population": 739945.0,
+   "eligible_ohca_per_year": 53.351230125782294,
+   "covered_pop_share": 0.4038462318145268,
+   "survivors_per_year": 0.10910291327828298,
+   "survivors_per_million_pop": 0.14744732821802023,
+   "survivors_per_million_covered": 0.3651075993838613
+  },
+  {
+   "imd_decile": 10,
+   "population": 665276.0,
+   "eligible_ohca_per_year": 48.91959183847337,
+   "covered_pop_share": 0.4011613225187742,
+   "survivors_per_year": 0.08100620183269903,
+   "survivors_per_million_pop": 0.12176330099492397,
+   "survivors_per_million_covered": 0.3035270205771782
+  }
+ ],
+ "concentration_index": -0.10658335701567771,
+ "concentration_index_note": "rank from most to least deprived; negative = gain concentrated in deprived areas",
+ "by_ambulance_delay_quintile": [
+  {
+   "quintile": 1,
+   "mean_spatial_delay_min": 0.38850563895110335,
+   "covered_pop_share": 0.37629585933635146,
+   "survivors_per_million_covered": 0.2802547851551385
+  },
+  {
+   "quintile": 2,
+   "mean_spatial_delay_min": 0.8893399634590463,
+   "covered_pop_share": 0.3854053584953295,
+   "survivors_per_million_covered": 0.34100246535584006
+  },
+  {
+   "quintile": 3,
+   "mean_spatial_delay_min": 1.5397549555751397,
+   "covered_pop_share": 0.44536783757550474,
+   "survivors_per_million_covered": 0.364478476383978
+  },
+  {
+   "quintile": 4,
+   "mean_spatial_delay_min": 2.622808110074772,
+   "covered_pop_share": 0.3068939493216413,
+   "survivors_per_million_covered": 0.40578089061444816
+  },
+  {
+   "quintile": 5,
+   "mean_spatial_delay_min": 5.4176756294250685,
+   "covered_pop_share": 0.19762453883600045,
+   "survivors_per_million_covered": 0.8044498130483938
+  }
+ ]
+}

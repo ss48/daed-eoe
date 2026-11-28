@@ -1,0 +1,196 @@
+{
+  "_source": "AmbSYS-Time-Series-to-20261031-qli54.xlsx, sheet Raw; NHS England AmbSYS. Category 1 (life-threatening).",
+  "_note": "mean exact over 12 months; p90 is an incident-weighted average of monthly 90th centiles (approximation).",
+  "EEAST": {
+    "period": "November 2025-26 to October 2026-27",
+    "c1_incidents_12m": 100809,
+    "c1_mean_min": 8.646,
+    "c1_p90_min_approx": 16.262,
+    "c1_mean_min_monthly_range": [
+      8.07,
+      9.23
+    ],
+    "monthly": [
+      {
+        "year": "2025-26",
+        "month": "November",
+        "n": 8149,
+        "mean_s": 538,
+        "p90_s": 1000
+      },
+      {
+        "year": "2025-26",
+        "month": "December",
+        "n": 9009,
+        "mean_s": 519,
+        "p90_s": 979
+      },
+      {
+        "year": "2025-26",
+        "month": "January",
+        "n": 9039,
+        "mean_s": 554,
+        "p90_s": 1041
+      },
+      {
+        "year": "2025-26",
+        "month": "February",
+        "n": 7658,
+        "mean_s": 525,
+        "p90_s": 986
+      },
+      {
+        "year": "2025-26",
+        "month": "March",
+        "n": 8176,
+        "mean_s": 489,
+        "p90_s": 897
+      },
+      {
+        "year": "2026-27",
+        "month": "April",
+        "n": 7761,
+        "mean_s": 484,
+        "p90_s": 917
+      },
+      {
+        "year": "2026-27",
+        "month": "May",
+        "n": 8593,
+        "mean_s": 497,
+        "p90_s": 929
+      },
+      {
+        "year": "2026-27",
+        "month": "June",
+        "n": 8646,
+        "mean_s": 531,
+        "p90_s": 1008
+      },
+      {
+        "year": "2026-27",
+        "month": "July",
+        "n": 8649,
+        "mean_s": 529,
+        "p90_s": 995
+      },
+      {
+        "year": "2026-27",
+        "month": "August",
+        "n": 8153,
+        "mean_s": 526,
+        "p90_s": 978
+      },
+      {
+        "year": "2026-27",
+        "month": "September",
+        "n": 8138,
+        "mean_s": 522,
+        "p90_s": 988
+      },
+      {
+        "year": "2026-27",
+        "month": "October",
+        "n": 8838,
+        "mean_s": 507,
+        "p90_s": 980
+      }
+    ]
+  },
+  "England": {
+    "period": "November 2025-26 to October 2026-27",
+    "c1_incidents_12m": 961012,
+    "c1_mean_min": 7.94,
+    "c1_p90_min_approx": 14.182,
+    "c1_mean_min_monthly_range": [
+      7.67,
+      8.12
+    ],
+    "monthly": [
+      {
+        "year": "2025-26",
+        "month": "November",
+        "n": 80426,
+        "mean_s": 481,
+        "p90_s": 854
+      },
+      {
+        "year": "2025-26",
+        "month": "December",
+        "n": 85557,
+        "mean_s": 479,
+        "p90_s": 854
+      },
+      {
+        "year": "2025-26",
+        "month": "January",
+        "n": 82592,
+        "mean_s": 487,
+        "p90_s": 867
+      },
+      {
+        "year": "2025-26",
+        "month": "February",
+        "n": 70938,
+        "mean_s": 470,
+        "p90_s": 839
+      },
+      {
+        "year": "2025-26",
+        "month": "March",
+        "n": 78290,
+        "mean_s": 466,
+        "p90_s": 827
+      },
+      {
+        "year": "2026-27",
+        "month": "April",
+        "n": 74428,
+        "mean_s": 460,
+        "p90_s": 823
+      },
+      {
+        "year": "2026-27",
+        "month": "May",
+        "n": 82666,
+        "mean_s": 472,
+        "p90_s": 838
+      },
+      {
+        "year": "2026-27",
+        "month": "June",
+        "n": 83593,
+        "mean_s": 485,
+        "p90_s": 865
+      },
+      {
+        "year": "2026-27",
+        "month": "July",
+        "n": 81766,
+        "mean_s": 480,
+        "p90_s": 863
+      },
+      {
+        "year": "2026-27",
+        "month": "August",
+        "n": 76996,
+        "mean_s": 476,
+        "p90_s": 851
+      },
+      {
+        "year": "2026-27",
+        "month": "September",
+        "n": 78493,
+        "mean_s": 479,
+        "p90_s": 859
+      },
+      {
+        "year": "2026-27",
+        "month": "October",
+        "n": 85267,
+        "mean_s": 479,
+        "p90_s": 865
+      }
+    ]
+  }
+}
